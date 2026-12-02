@@ -1,19 +1,10 @@
-"""Task 1 - Level 2 - Q11: Write a program to check whether a number is positive, negative, or zero."""
+# Task 1 - Level 2 - Q11: Write a program to check whether a number is positive, negative, or zero.
 
+num = float(input("Enter a number: "))
 
-def check_number_sign(number: float) -> str:
-    """Return 'Positive', 'Negative', or 'Zero' for the given number."""
-    if number > 0:
-        return "Positive"
-    if number < 0:
-        return "Negative"
-    return "Zero"
-
-
-def main() -> None:
-    num = float(input("Enter a number: "))
-    print(f"The number is {check_number_sign(num)}.")
-
-
-if __name__ == "__main__":
-    main()
+if num > 0:
+    print("Positive")
+elif num < 0:
+    print("Negative")
+else:
+    print("Zero")
